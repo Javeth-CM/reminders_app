@@ -1,0 +1,15 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+.DS_Store
+.idea/
+*.iml
+
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/Podfile.lock
+
+*.log
